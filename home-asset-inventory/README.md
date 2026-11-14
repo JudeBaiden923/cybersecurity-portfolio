@@ -1,36 +1,24 @@
-# Home Office Asset Inventory and Sensitivity Classification
+# Home Asset Inventory
 
-## Project overview
-This is a **practice home-office network inventory** prepared for a cybersecurity asset management exercise. It illustrates how a small business can document devices and prioritize protection based on the sensitivity of information they handle. **It is not a verified inventory of my actual network.**
+For this cybersecurity practice project, I looked at the devices that might be connected to a small home-office network. The goal was to figure out what each device is used for and which ones would need more protection if someone gained unauthorized access.
 
-## Included files
-- [home_asset_inventory.csv](home_asset_inventory.csv) — six devices with network access, owner, location, notes, and sensitivity.
-- Three reference examples supplied in the training template: network router, desktop, and guest smartphone.
-- Three additional example assets: laptop, wireless printer, and smart TV.
+I started with the three devices already in the exercise (a router, desktop, and guest smartphone) and added a laptop, wireless printer, and smart TV.
 
-## Approach
-I identified devices connected to or used with the home network and recorded:
-1. **Network access:** how often a device is connected.
-2. **Owner:** who is responsible for it.
-3. **Location:** whether it is on-premises or used elsewhere.
-4. **Notes:** what information it handles or how it connects.
-5. **Sensitivity:** the level of protection the device's information may require.
+## What I included
 
-## Classification guide
-| Classification | Access designation |
-| --- | --- |
-| Restricted | Need-to-know |
-| Confidential | Limited to specific users |
-| Internal-only | Users on-premises |
-| Public | Anyone |
+The [asset inventory](home_asset_inventory.csv) lists each device, how often it connects to the network, who owns it, where it's located, and a short note about the information it might handle. I also gave each device a sensitivity level.
 
-Classification depends on actual use and stored information. The laptop, printer, and smart TV classifications are illustrative assumptions for this scenario rather than independently assessed risks.
+## How I classified the devices
 
-## Security considerations
-- Restrict access to sensitive business and personal files on computers.
-- Secure the router with appropriate credentials and current firmware.
-- Protect printed documents and printer access.
-- Keep internet-connected devices updated and use network segmentation where practical.
+- **Restricted:** Information that should only be available on a need-to-know basis, such as private business files on the desktop or laptop.
+- **Confidential:** Information that should be limited to specific users, such as documents sent to a wireless printer.
+- **Internal-only:** Devices or information intended for people using the home network, such as a smart TV or guest device.
+- **Public:** Information that anyone can access.
 
-## Skills demonstrated
-Asset inventory, basic risk assessment, sensitivity classification, documentation, and understanding of confidentiality, integrity, and availability.
+The classifications depend on how a device is actually used. These are examples for the course scenario, **not a real inventory of my home network**.
+
+## What I learned
+
+This exercise helped me understand why keeping track of devices is an important part of security. Even something like a printer or smart TV can create risks if it isn't secured. Knowing what devices are connected and what information they handle helps a business decide where stronger protection is needed.
+
+**Skills practiced:** Asset management, documenting network devices, sensitivity classification, and basic risk assessment.
