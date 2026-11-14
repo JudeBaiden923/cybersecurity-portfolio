@@ -1,0 +1,7 @@
+"Asset","Network access","Owner","Location","Notes","Sensitivity"
+"Network router","Continuous","Internet service provider (ISP)","On-premises","Has a 2.4 GHz and 5 GHz connection. All devices on the home network connect to the 5 GHz frequency.","Confidential"
+"Desktop","Occasional","Homeowner","On-premises","Contains private information, like photos.","Restricted"
+"Guest smartphone","Occasional","Friend","On and Off-premises","Connects to my home network.","Internal-only"
+"Laptop","Continuous","Homeowner","On-premises","Stores business files and personal information. Connects through Wi-Fi.","Restricted"
+"Wireless printer","Occasional","Homeowner","On-premises","Connects through Wi-Fi and prints business documents that may contain private information.","Confidential"
+"Smart TV","Occasional","Homeowner","On-premises","Connects to Wi-Fi and stores streaming account information.","Internal-only"
