@@ -40,6 +40,11 @@ Assessed a simulated mobile marketplace before launch by mapping product search,
 
 [Read case study](pasta-threat-model.md)
 
+### 4. Incident Handler’s Journal
+Documented a simulated ransomware incident at a primary care clinic, including initial access, operational impact, and follow-up investigation questions.
+
+[Read journal entry](incident-handlers-journal.md)
+
 ## TryHackMe Learning
 
 
