@@ -35,6 +35,11 @@ Analyzed a **simulated** ICMP flood denial-of-service incident using the Identif
 
 
 
+### 3. PASTA Threat Model for a Sneaker Marketplace
+Assessed a simulated mobile marketplace before launch by mapping product search, identifying risks to user data, and defining four controls to verify before release.
+
+[Read case study](pasta-threat-model.md)
+
 ## TryHackMe Learning
 
 
