@@ -45,6 +45,12 @@ Documented a simulated ransomware incident at a primary care clinic, including i
 
 [Read journal entry](incident-handlers-journal.md)
 
+### 5. Packet Capture and Analysis with Wireshark and tcpdump
+
+Captured TCP traffic in a Linux lab and compared terminal-based packet capture with Wireshark’s interactive packet inspection.
+
+[Read lab write-up](packet-analysis.md) · [Download comparison diagram](wireshark-vs-tcpdump.pptx)
+
 ## TryHackMe Learning
 
 
